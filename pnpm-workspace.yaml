@@ -27,45 +27,46 @@ minimumReleaseAgeExclude:
   - eslint-plugin-solid@0.20.1
   - '@solidjs/router@2.0.0'
   - '@solidjs/vite-plugin@3.0.1'
-  - '@vercel/backends@29.0.0'
-  - '@vercel/build-utils@15.7.0'
-  - '@vercel/cervel@0.1.99'
+  - '@vercel/backends@29.0.0 || 31.0.0'
+  - '@vercel/build-utils@15.7.0 || 15.9.0'
+  - '@vercel/cervel@0.1.99 || 0.1.101'
   - '@vercel/cli-auth@0.4.3'
-  - '@vercel/cli-support@68.0.0'
-  - '@vercel/container@29.0.0'
-  - '@vercel/elysia@29.0.0'
-  - '@vercel/express@29.0.0'
-  - '@vercel/fastify@29.0.0'
-  - '@vercel/gatsby-plugin-vercel-builder@2.2.91'
-  - '@vercel/go@32.0.0'
-  - '@vercel/h3@29.0.0'
-  - '@vercel/hono@29.0.0'
-  - '@vercel/hydrogen@30.0.0'
-  - '@vercel/koa@29.0.0'
-  - '@vercel/nestjs@29.0.0'
-  - '@vercel/next@33.0.0'
-  - '@vercel/node@34.0.0'
+  - '@vercel/cli-support@68.5.0'
+  - '@vercel/container@29.0.0 || 31.0.0'
+  - '@vercel/elysia@29.0.0 || 31.0.0'
+  - '@vercel/express@29.0.0 || 31.0.0'
+  - '@vercel/fastify@29.0.0 || 31.0.0'
+  - '@vercel/gatsby-plugin-vercel-builder@2.2.91 || 2.2.93'
+  - '@vercel/go@32.0.0 || 34.0.0'
+  - '@vercel/h3@29.0.0 || 31.0.0'
+  - '@vercel/hono@29.0.0 || 31.0.0'
+  - '@vercel/hydrogen@30.0.0 || 32.0.0'
+  - '@vercel/koa@29.0.0 || 31.0.0'
+  - '@vercel/nestjs@29.0.0 || 31.0.0'
+  - '@vercel/next@33.0.0 || 35.0.0'
+  - '@vercel/node@34.0.0 || 36.0.0'
   - '@vercel/python-analysis@0.16.0'
-  - '@vercel/python@35.0.0'
-  - '@vercel/redwood@31.0.0'
-  - '@vercel/remix-builder@34.0.0'
-  - '@vercel/ruby@31.0.0'
-  - '@vercel/rust@30.0.0'
+  - '@vercel/python@35.0.0 || 37.0.0'
+  - '@vercel/redwood@31.0.0 || 33.0.0'
+  - '@vercel/remix-builder@34.0.0 || 36.0.0'
+  - '@vercel/ruby@31.0.0 || 33.0.0'
+  - '@vercel/rust@30.0.0 || 32.0.0'
   - '@vercel/sandbox@5.0.0'
-  - '@vercel/static-build@31.0.0'
-  - '@vercel/vc-native-darwin-arm64@68.0.0'
-  - '@vercel/vc-native-darwin-x64@68.0.0'
-  - '@vercel/vc-native-linux-arm64-musl@68.0.0'
-  - '@vercel/vc-native-linux-arm64@68.0.0'
-  - '@vercel/vc-native-linux-x64-musl@68.0.0'
-  - '@vercel/vc-native-linux-x64@68.0.0'
-  - '@vercel/vc-native-win32-arm64@68.0.0'
-  - '@vercel/vc-native-win32-x64@68.0.0'
+  - '@vercel/static-build@31.0.0 || 33.0.0'
+  - '@vercel/vc-native-darwin-arm64@68.5.0'
+  - '@vercel/vc-native-darwin-x64@68.5.0'
+  - '@vercel/vc-native-linux-arm64-musl@68.5.0'
+  - '@vercel/vc-native-linux-arm64@68.5.0'
+  - '@vercel/vc-native-linux-x64-musl@68.5.0'
+  - '@vercel/vc-native-linux-x64@68.5.0'
+  - '@vercel/vc-native-win32-arm64@68.5.0'
+  - '@vercel/vc-native-win32-x64@68.5.0'
   - sandbox@5.0.0
-  - vercel@68.0.0
+  - vercel@68.5.0
   - cross-spawn@7.1.0
   - node@26.14.0
   - tar@8.0.2
+  - '@vercel/prepare-flags-definitions@0.8.0'
 
 overrides:
   ajv@>=7.0.0-alpha.0 <8.18.0: ^8.18.0
@@ -84,5 +85,5 @@ overrides:
 
 trustPolicy: no-downgrade
 trustPolicyExclude:
-  - vercel@68.0.0
+  - vercel@68.5.0
   - '@vercel/*'
