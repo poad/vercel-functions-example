@@ -12,67 +12,50 @@ minimumReleaseAge: 10080 # 7 days in minutes
 
 minimumReleaseAgeExclude:
   - pnpm@12.26.0
-
-  - '@solidjs/babel-plugin@2.0.0'
-  - '@solidjs/compiler-darwin-arm64@2.0.0'
-  - '@solidjs/compiler-darwin-x64@2.0.0'
-  - '@solidjs/compiler-linux-arm64-gnu@2.0.0'
-  - '@solidjs/compiler-linux-x64-gnu@2.0.0'
-  - '@solidjs/compiler-wasm32-wasi@2.0.0'
-  - '@solidjs/compiler-win32-x64-msvc@2.0.0'
-  - '@solidjs/compiler@2.0.0'
-  - '@solidjs/web@2.0.4'
-  - '@solidjs/signals@2.0.4'
-  - solid-js@2.0.4
-  - eslint-plugin-solid@0.20.1
-  - '@solidjs/router@2.0.0'
-  - '@solidjs/vite-plugin@3.0.1'
-  - '@vercel/backends@29.0.0 || 31.0.0'
-  - '@vercel/build-utils@15.7.0 || 15.9.0'
-  - '@vercel/cervel@0.1.99 || 0.1.101'
-  - '@vercel/cli-auth@0.4.3'
-  - '@vercel/cli-support@68.5.0'
-  - '@vercel/container@29.0.0 || 31.0.0'
-  - '@vercel/elysia@29.0.0 || 31.0.0'
-  - '@vercel/express@29.0.0 || 31.0.0'
-  - '@vercel/fastify@29.0.0 || 31.0.0'
-  - '@vercel/gatsby-plugin-vercel-builder@2.2.91 || 2.2.93'
-  - '@vercel/go@32.0.0 || 34.0.0'
-  - '@vercel/h3@29.0.0 || 31.0.0'
-  - '@vercel/hono@29.0.0 || 31.0.0'
-  - '@vercel/hydrogen@30.0.0 || 32.0.0'
-  - '@vercel/koa@29.0.0 || 31.0.0'
-  - '@vercel/nestjs@29.0.0 || 31.0.0'
-  - '@vercel/next@33.0.0 || 35.0.0'
-  - '@vercel/node@34.0.0 || 36.0.0'
-  - '@vercel/python-analysis@0.16.0'
-  - '@vercel/python@35.0.0 || 37.0.0'
-  - '@vercel/redwood@31.0.0 || 33.0.0'
-  - '@vercel/remix-builder@34.0.0 || 36.0.0'
-  - '@vercel/ruby@31.0.0 || 33.0.0'
-  - '@vercel/rust@30.0.0 || 32.0.0'
-  - '@vercel/sandbox@5.0.0'
-  - '@vercel/static-build@31.0.0 || 33.0.0'
-  - '@vercel/vc-native-darwin-arm64@68.5.0'
-  - '@vercel/vc-native-darwin-x64@68.5.0'
-  - '@vercel/vc-native-linux-arm64-musl@68.5.0'
-  - '@vercel/vc-native-linux-arm64@68.5.0'
-  - '@vercel/vc-native-linux-x64-musl@68.5.0'
-  - '@vercel/vc-native-linux-x64@68.5.0'
-  - '@vercel/vc-native-win32-arm64@68.5.0'
-  - '@vercel/vc-native-win32-x64@68.5.0'
-  - sandbox@5.0.0
-  - vercel@68.5.0
-  - cross-spawn@7.1.0
-  - node@26.14.0
-  - tar@8.0.2
+  - '@vercel/backends@31.0.0'
+  - '@vercel/build-utils@15.9.0'
+  - '@vercel/cervel@0.1.101'
+  - '@vercel/cli-support@68.6.0'
+  - '@vercel/container@31.0.0'
+  - '@vercel/elysia@31.0.0'
+  - '@vercel/express@31.0.0'
+  - '@vercel/fastify@31.0.0'
+  - '@vercel/gatsby-plugin-vercel-builder@2.2.93'
+  - '@vercel/go@34.0.0'
+  - '@vercel/h3@31.0.0'
+  - '@vercel/hono@31.0.0'
+  - '@vercel/hydrogen@32.0.0'
+  - '@vercel/koa@31.0.0'
+  - '@vercel/nestjs@31.0.0'
+  - '@vercel/next@35.0.1'
+  - '@vercel/node@36.0.0'
   - '@vercel/prepare-flags-definitions@0.8.0'
+  - '@vercel/python@37.0.0'
+  - '@vercel/redwood@33.0.0'
+  - '@vercel/remix-builder@36.0.0'
+  - '@vercel/ruby@33.0.0'
+  - '@vercel/rust@32.0.0'
+  - '@vercel/static-build@33.0.1'
+  - '@vercel/vc-native-darwin-arm64@68.6.0'
+  - '@vercel/vc-native-darwin-x64@68.6.0'
+  - '@vercel/vc-native-linux-arm64-musl@68.6.0'
+  - '@vercel/vc-native-linux-arm64@68.6.0'
+  - '@vercel/vc-native-linux-x64-musl@68.6.0'
+  - '@vercel/vc-native-linux-x64@68.6.0'
+  - '@vercel/vc-native-win32-arm64@68.6.0'
+  - '@vercel/vc-native-win32-x64@68.6.0'
+  - cross-spawn@7.1.0 || 7.1.1
+  - node@26.14.0
+  - vercel@68.6.0
+  - minimatch@11.0.10
 
 overrides:
   ajv@>=7.0.0-alpha.0 <8.18.0: ^8.18.0
   cross-spawn@>=7.0.0 <7.1.0: ^7.1.0
+  cross-spawn@>=7.0.0 <7.1.1: ^7.1.1
   glob@>=9.0.0 <=14.0.1: ^14.0.2
   js-yaml@>=4.0.0 <4.3.2: ^4.3.2
+  minimatch@>=11.0.6 <=11.0.9: ^11.0.10
   minimatch@>=7.0.0 <11.0.1: ^11.0.1
   path-to-regexp@>=4.0.0 <6.3.0: ^6.3.0
   path-to-regexp@>=8.0.0 <8.4.0: ^8.4.0
@@ -85,5 +68,5 @@ overrides:
 
 trustPolicy: no-downgrade
 trustPolicyExclude:
-  - vercel@68.5.0
+  - vercel@68.6.0
   - '@vercel/*'
