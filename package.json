@@ -20,7 +20,7 @@
     "@hono/zod-validator": "^0.9.1",
     "@neondatabase/serverless": "^1.2.2",
     "flowbite": "^4.0.2",
-    "hono": "^4.13.23",
+    "hono": "^5.0.0-rc.1",
     "zod": "^4.6.7"
   },
   "devDependencies": {
@@ -45,7 +45,7 @@
   "devEngines": {
     "packageManager": {
       "name": "pnpm",
-      "version": "12.26.0",
+      "version": "12.28.0",
       "onFail": "download"
     },
     "runtime": {
