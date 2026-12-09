@@ -11,7 +11,9 @@ blockExoticSubdeps: true
 minimumReleaseAge: 10080 # 7 days in minutes
 
 minimumReleaseAgeExclude:
-  - pnpm@12.26.0
+  - pnpm@12.28.0
+  - node@26.15.0
+
   - '@vercel/backends@31.0.0'
   - '@vercel/build-utils@15.9.0'
   - '@vercel/cervel@0.1.101'
@@ -45,7 +47,6 @@ minimumReleaseAgeExclude:
   - '@vercel/vc-native-win32-arm64@68.6.0'
   - '@vercel/vc-native-win32-x64@68.6.0'
   - cross-spawn@7.1.0 || 7.1.1
-  - node@26.14.0
   - vercel@68.6.0
   - minimatch@11.0.10
 
