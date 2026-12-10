@@ -2996,8 +2996,8 @@ packages:
     peerDependencies:
       seroval: ^1.8.0
 
-  seroval@1.8.4:
-    resolution: {integrity: sha512-M41hGpIUfXOZF4b2smeQHRHPPdavTEwz8mJ3Y0e0VUm7zn93+zP2z7PVwY8rVcgF/vO3iKK4iSDeJIyaucNsKA==}
+  seroval@1.8.5:
+    resolution: {integrity: sha512-irQd4C+TzC1r9C1I7+O8mPwCW3FJPDqqRBCz/XamXfDu4M2cheeonpVjZeOD9T0hi7WeQez6J3g0TB1eo5SJjA==}
     engines: {node: '>=20'}
 
   setprototypeof@1.1.1:
@@ -4033,8 +4033,8 @@ snapshots:
   '@solidjs/web@2.0.4(solid-js@2.0.4)':
     dependencies:
       csstype: 3.2.4
-      seroval: 1.8.4
-      seroval-plugins: 1.8.1(seroval@1.8.4)
+      seroval: 1.8.5
+      seroval-plugins: 1.8.1(seroval@1.8.5)
       solid-js: 2.0.4
 
   '@tailwindcss/node@4.3.5':
@@ -5771,11 +5771,11 @@ snapshots:
   semver@7.8.6:
     optional: true
 
-  seroval-plugins@1.8.1(seroval@1.8.4):
+  seroval-plugins@1.8.1(seroval@1.8.5):
     dependencies:
-      seroval: 1.8.4
+      seroval: 1.8.5
 
-  seroval@1.8.4: {}
+  seroval@1.8.5: {}
 
   setprototypeof@1.1.1:
     optional: true
@@ -5800,8 +5800,8 @@ snapshots:
   solid-js@2.0.4:
     dependencies:
       '@solidjs/signals': 2.0.4
-      seroval: 1.8.4
-      seroval-plugins: 1.8.1(seroval@1.8.4)
+      seroval: 1.8.5
+      seroval-plugins: 1.8.1(seroval@1.8.5)
 
   source-map-js@1.3.0: {}
 
