@@ -20,7 +20,7 @@
     "@hono/zod-validator": "^0.9.1",
     "@neondatabase/serverless": "^1.2.2",
     "flowbite": "^5.0.0",
-    "hono": "^5.0.0",
+    "hono": "^5.0.1",
     "zod": "^4.6.7"
   },
   "devDependencies": {
@@ -31,7 +31,7 @@
     "@testing-library/jest-dom": "^8.0.0",
     "autoprefixer": "^10.7.1",
     "eslint-plugin-solid": "^0.20.1",
-    "jsdom": "^31.0.1",
+    "jsdom": "^31.2.0",
     "oxfmt": "^0.82.0",
     "oxlint": "^1.97.0",
     "postcss": "^8.5.34",
