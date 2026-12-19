@@ -11,44 +11,72 @@ blockExoticSubdeps: true
 minimumReleaseAge: 10080 # 7 days in minutes
 
 minimumReleaseAgeExclude:
-  - pnpm@12.29.0
-  - node@26.15.0
-
-  - '@vercel/backends@31.0.0'
-  - '@vercel/build-utils@15.9.0'
-  - '@vercel/cervel@0.1.101'
-  - '@vercel/cli-support@68.6.0'
-  - '@vercel/container@31.0.0'
-  - '@vercel/elysia@31.0.0'
-  - '@vercel/express@31.0.0'
-  - '@vercel/fastify@31.0.0'
-  - '@vercel/gatsby-plugin-vercel-builder@2.2.93'
-  - '@vercel/go@34.0.0'
-  - '@vercel/h3@31.0.0'
-  - '@vercel/hono@31.0.0'
-  - '@vercel/hydrogen@32.0.0'
-  - '@vercel/koa@31.0.0'
-  - '@vercel/nestjs@31.0.0'
-  - '@vercel/next@35.0.1'
-  - '@vercel/node@36.0.0'
+  - pnpm@12.30.1
+  - node@26.15.1
+  - '@vercel/backends@31.0.0 || 37.0.0'
+  - '@vercel/build-utils@15.9.0 || 15.15.0'
+  - '@vercel/cervel@0.1.101 || 0.1.110'
+  - '@vercel/cli-support@68.6.0 || 69.5.1'
+  - '@vercel/container@31.0.0 || 37.0.0'
+  - '@vercel/elysia@31.0.0 || 37.0.0'
+  - '@vercel/express@31.0.0 || 37.0.0'
+  - '@vercel/fastify@31.0.0 || 37.0.0'
+  - '@vercel/gatsby-plugin-vercel-builder@2.2.93 || 2.2.102'
+  - '@vercel/go@34.0.0 || 40.0.0'
+  - '@vercel/h3@31.0.0 || 37.0.0'
+  - '@vercel/hono@31.0.0 || 37.0.0'
+  - '@vercel/hydrogen@32.0.0 || 38.0.0'
+  - '@vercel/koa@31.0.0 || 37.0.0'
+  - '@vercel/nestjs@31.0.0 || 37.0.0'
+  - '@vercel/next@35.0.1 || 41.0.0'
+  - '@vercel/node@36.0.0 || 42.0.0'
   - '@vercel/prepare-flags-definitions@0.8.0'
-  - '@vercel/python@37.0.0'
-  - '@vercel/redwood@33.0.0'
-  - '@vercel/remix-builder@36.0.0'
-  - '@vercel/ruby@33.0.0'
-  - '@vercel/rust@32.0.0'
-  - '@vercel/static-build@33.0.1'
-  - '@vercel/vc-native-darwin-arm64@68.6.0'
-  - '@vercel/vc-native-darwin-x64@68.6.0'
-  - '@vercel/vc-native-linux-arm64-musl@68.6.0'
-  - '@vercel/vc-native-linux-arm64@68.6.0'
-  - '@vercel/vc-native-linux-x64-musl@68.6.0'
-  - '@vercel/vc-native-linux-x64@68.6.0'
-  - '@vercel/vc-native-win32-arm64@68.6.0'
-  - '@vercel/vc-native-win32-x64@68.6.0'
+  - '@vercel/python@37.0.0 || 43.0.0'
+  - '@vercel/redwood@33.0.0 || 39.0.0'
+  - '@vercel/remix-builder@36.0.0 || 42.0.0'
+  - '@vercel/ruby@33.0.0 || 39.0.0'
+  - '@vercel/rust@32.0.0 || 38.0.0'
+  - '@vercel/static-build@33.0.1 || 39.0.0'
+  - '@vercel/vc-native-darwin-arm64@68.6.0 || 69.5.1'
+  - '@vercel/vc-native-darwin-x64@68.6.0 || 69.5.1'
+  - '@vercel/vc-native-linux-arm64-musl@68.6.0 || 69.5.1'
+  - '@vercel/vc-native-linux-arm64@68.6.0 || 69.5.1'
+  - '@vercel/vc-native-linux-x64-musl@68.6.0 || 69.5.1'
+  - '@vercel/vc-native-linux-x64@68.6.0 || 69.5.1'
+  - '@vercel/vc-native-win32-arm64@68.6.0 || 69.5.1'
+  - '@vercel/vc-native-win32-x64@68.6.0 || 69.5.1'
   - cross-spawn@7.1.0 || 7.1.1
-  - vercel@68.6.0
+  - vercel@68.6.0 || 69.5.1
   - minimatch@11.0.10
+  - '@typescript/typescript-aix-ppc64@7.1.2'
+  - '@typescript/typescript-android-arm64@7.1.2'
+  - '@typescript/typescript-darwin-arm64@7.1.2'
+  - '@typescript/typescript-darwin-x64@7.1.2'
+  - '@typescript/typescript-freebsd-arm64@7.1.2'
+  - '@typescript/typescript-freebsd-x64@7.1.2'
+  - '@typescript/typescript-linux-arm64@7.1.2'
+  - '@typescript/typescript-linux-arm@7.1.2'
+  - '@typescript/typescript-linux-loong64@7.1.2'
+  - '@typescript/typescript-linux-mips64el@7.1.2'
+  - '@typescript/typescript-linux-ppc64@7.1.2'
+  - '@typescript/typescript-linux-riscv64@7.1.2'
+  - '@typescript/typescript-linux-s390x@7.1.2'
+  - '@typescript/typescript-linux-x64@7.1.2'
+  - '@typescript/typescript-netbsd-arm64@7.1.2'
+  - '@typescript/typescript-netbsd-x64@7.1.2'
+  - '@typescript/typescript-openbsd-arm64@7.1.2'
+  - '@typescript/typescript-openbsd-x64@7.1.2'
+  - '@typescript/typescript-sunos-x64@7.1.2'
+  - '@typescript/typescript-win32-arm64@7.1.2'
+  - '@typescript/typescript-win32-x64@7.1.2'
+  - '@vercel/cli-auth@0.4.7'
+  - '@vercel/cli-config@0.6.1'
+  - '@vercel/error-utils@2.2.4'
+  - '@vercel/gatsby-plugin-vercel-analytics@1.0.14'
+  - '@vercel/python-analysis@0.16.3'
+  - '@vercel/static-config@3.4.7'
+  - typescript@7.1.2
+  - vite@8.4.4
 
 overrides:
   ajv@>=7.0.0-alpha.0 <8.18.0: ^8.18.0
@@ -65,8 +93,9 @@ overrides:
   tar@<8.0.2: ^8.0.2
   undici: '>=6'
   zod@<4.6.6: ^4.6.6
+  undici-types: '>=8'
 
 trustPolicy: no-downgrade
 trustPolicyExclude:
-  - vercel@68.6.0
+  - vercel
   - '@vercel/*'
