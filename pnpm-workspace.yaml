@@ -47,7 +47,7 @@ minimumReleaseAgeExclude:
   - '@vercel/vc-native-win32-x64@68.6.0 || 69.5.1'
   - cross-spawn@7.1.0 || 7.1.1
   - vercel@68.6.0 || 69.5.1
-  - minimatch@11.0.10
+  - minimatch@11.0.10 || 11.0.25 || 11.0.26
   - '@typescript/typescript-aix-ppc64@7.1.2'
   - '@typescript/typescript-android-arm64@7.1.2'
   - '@typescript/typescript-darwin-arm64@7.1.2'
@@ -77,24 +77,30 @@ minimumReleaseAgeExclude:
   - '@vercel/static-config@3.4.7'
   - typescript@7.1.2
   - vite@8.4.4
+  - tar@8.2.2
+  - glob@15.0.14
+  - '@isaacs/nonrecursive-glob-match@1.1.13'
 
 overrides:
   ajv@>=7.0.0-alpha.0 <8.18.0: ^8.18.0
   cross-spawn@>=7.0.0 <7.1.0: ^7.1.0
   cross-spawn@>=7.0.0 <7.1.1: ^7.1.1
-  glob@>=9.0.0 <=14.0.1: ^14.0.2
+  glob@>=9.0.0 <=14.0.1: ^15.0.14
   js-yaml@>=4.0.0 <4.3.2: ^4.3.2
-  minimatch@>=11.0.6 <=11.0.9: ^11.0.10
-  minimatch@>=7.0.0 <11.0.1: ^11.0.1
+  minimatch@>=11.0.6 <=11.0.9: ^11.0.25
+  minimatch@>=7.0.0 <11.0.1: ^11.0.25
   path-to-regexp@>=4.0.0 <6.3.0: ^6.3.0
   path-to-regexp@>=8.0.0 <8.4.0: ^8.4.0
   semver: '>=7'
   smol-toml@<=1.8.0: ^1.9.0
-  tar@<8.0.2: ^8.0.2
+  tar@<8.0.2: ^8.2.2
   undici: '>=6'
   zod@<4.6.6: ^4.6.6
   undici-types: '>=8'
   parse5@>=7.0.0 <8.1.1: ^8.1.1
+  glob@>=9.2.0 <15.0.14: ^15.0.14
+  minimatch@>=11.0.0 <11.0.25: ^11.0.25
+  tar@>=8.2.0 <=8.2.1: ^8.2.2
 
 trustPolicy: no-downgrade
 trustPolicyExclude:
